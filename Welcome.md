@@ -1,1 +1,0 @@
-This wiki is an overview on the changes done to the vanilla game by Nether Tools.
