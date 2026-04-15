@@ -1,13 +1,10 @@
 A gold trinket is an early-game item crafted from a gold ingot and a gold nugget that can be worn in the head armor slot. Like all golden armor, piglins are attracted to gold trinkets, and do not attack any player wearing one.
 
-- Rarity tier: Common
 - Armor: 0
 - Armor Toughness: 0
 - Durability: N/A
 - Enchantability: N/A
 - Knockback resistance: 0
-- Renewable: Yes
-- Stackable: No
 
 # Obtaining
 ## Crafting
