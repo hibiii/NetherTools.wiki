@@ -8,7 +8,7 @@ Nether salad is a food item crafted from nylium roots.
 
 |Ingredients|Crafting Recipe|
 |---|---|
-|Crimson Roots or Warped Roots or Nether Sprouts + Bowl | recipe |
+|3 of Crimson Roots or Warped Roots or Nether Sprouts + Bowl | ![Crafting recipe for a Nether salad](nether_salad.png) |
 
 # Usage
 Nether salad can be eaten to restore 2 (🍗) hunger points and 0.8 saturation. After eating, the empty bowl remains, similarly to mushroom stew, suspicious stew, rabbit stew, and beetroot soup.
