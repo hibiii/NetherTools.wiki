@@ -10,7 +10,7 @@ A gold trinket is an early-game item crafted from a gold ingot and a gold nugget
 ## Crafting
 | Ingredients | Crafting Recipe |
 |-------------|-----------------|
-| Gold Ingot + Gold Nugget | recipe |
+| Gold Ingot + Gold Nugget | ![Crafting recipe for a gold trinket](gold_trinket.png) |
 
 # Usage
 ## Piglins
